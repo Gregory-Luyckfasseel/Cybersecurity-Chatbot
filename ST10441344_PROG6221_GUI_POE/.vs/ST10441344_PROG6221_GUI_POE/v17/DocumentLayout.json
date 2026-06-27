@@ -1,0 +1,65 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user-pc\\Documents\\GitHub\\prog6221-poe-Gregory-Luyckfasseel\\ST10441344_PROG6221_GUI_POE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{786F1AC2-A790-44E1-8817-CE214EB6E9F8}|ST10441344_PROG6221_GUI_POE\\ST10441344_PROG6221_GUI_POE.csproj|c:\\users\\user-pc\\documents\\github\\prog6221-poe-gregory-luyckfasseel\\st10441344_prog6221_gui_poe\\st10441344_prog6221_gui_poe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{786F1AC2-A790-44E1-8817-CE214EB6E9F8}|ST10441344_PROG6221_GUI_POE\\ST10441344_PROG6221_GUI_POE.csproj|solutionrelative:st10441344_prog6221_gui_poe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{786F1AC2-A790-44E1-8817-CE214EB6E9F8}|ST10441344_PROG6221_GUI_POE\\ST10441344_PROG6221_GUI_POE.csproj|c:\\users\\user-pc\\documents\\github\\prog6221-poe-gregory-luyckfasseel\\st10441344_prog6221_gui_poe\\st10441344_prog6221_gui_poe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{786F1AC2-A790-44E1-8817-CE214EB6E9F8}|ST10441344_PROG6221_GUI_POE\\ST10441344_PROG6221_GUI_POE.csproj|solutionrelative:st10441344_prog6221_gui_poe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Documents\\GitHub\\prog6221-poe-Gregory-Luyckfasseel\\ST10441344_PROG6221_GUI_POE\\ST10441344_PROG6221_GUI_POE\\Form1.cs",
+              "RelativeDocumentMoniker": "ST10441344_PROG6221_GUI_POE\\Form1.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Documents\\GitHub\\prog6221-poe-Gregory-Luyckfasseel\\ST10441344_PROG6221_GUI_POE\\ST10441344_PROG6221_GUI_POE\\Form1.cs",
+              "RelativeToolTip": "ST10441344_PROG6221_GUI_POE\\Form1.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAewKcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T10:11:54.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Documents\\GitHub\\prog6221-poe-Gregory-Luyckfasseel\\ST10441344_PROG6221_GUI_POE\\ST10441344_PROG6221_GUI_POE\\Form1.cs",
+              "RelativeDocumentMoniker": "ST10441344_PROG6221_GUI_POE\\Form1.cs",
+              "ToolTip": "C:\\Users\\user-pc\\Documents\\GitHub\\prog6221-poe-Gregory-Luyckfasseel\\ST10441344_PROG6221_GUI_POE\\ST10441344_PROG6221_GUI_POE\\Form1.cs [Design]",
+              "RelativeToolTip": "ST10441344_PROG6221_GUI_POE\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T10:05:39.204Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
